@@ -4,7 +4,7 @@ import Constants from 'expo-constants';
 // 👇 Acceso a la API key con fallback para desarrollo
 export const OPENWEATHER_API_KEY = 
   Constants.expoConfig?.extra?.openWeatherApiKey || 
-  'a5d978f5b792b309f4aa7ddbc43771c9'; // ← Fallback temporal (tu key real)
+  process.env.OPENWEATHER_API_KEY || '';
 
 const BASE_URL = 'https://api.openweathermap.org/data/2.5';
 
